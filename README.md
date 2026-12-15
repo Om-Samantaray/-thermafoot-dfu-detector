@@ -44,6 +44,6 @@ Engineering Highlights in Firmware
 👥 Team & Mentorship (Team Bug Busters — SRMIST)
 
 • Team Leader & Hardware/Firmware Lead: Om Samantaray (B.Tech Biomedical Engineering, SRMIST)
-• Team Member: Atharvi Priyadarshani Badoni
+• Team Member: Atharvi Priyadarshani Badoni,Jahnavi Rajesh, Mohd Rehan, Simran Gupta, Siddhi Modi
 • Faculty Mentor: Dr. Deboleena Sadhukhan (Department of Biomedical Engineering, SRMIST)
 • Industry Mentor: Roslyn Singh Ahluwalia (Founder, Zayra)
